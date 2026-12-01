@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.png" alt="Company Management System Banner" width="100%" />
+<img src="banner1.png" alt="Company Management System Banner" width="100%" />
 
 <br />
 
@@ -41,17 +41,17 @@
 <table>
   <tr>
     <td align="center" width="30%">
-      <img src="1.png" alt="Company Management System Login" width="100%" /><br />
+      <img src="1.png" alt="Company Management System Login" width="80%" /><br />
       <b>Secure Login &amp; Cloud Status</b>
     </td>
     <td align="center" width="70%">
-      <img src="2.png" alt="Company Management System Dashboard" width="100%" /><br />
+      <img src="2.png" alt="Company Management System Dashboard" width="90%" /><br />
       <b>Executive Dashboard &amp; Live Sync</b>
     </td>
   </tr>
   <tr>
     <td align="center" colspan="2">
-      <img src="flow.jpg" alt="Company Management System Workflow" width="100%" /><br />
+      <img src="flow.jpg" alt="Company Management System Workflow" width="60%" /><br />
       <b>End-to-End System Architecture &amp; Workflow</b>
     </td>
   </tr>
