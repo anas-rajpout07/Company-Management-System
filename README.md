@@ -37,9 +37,26 @@
 - [🤝 Let's Work Together](#lets-work-together)
 
 ---
-<img src="1.png" alt="Company Management System login" width="100%" />
-<img src="2.png" alt="Company Management System dashboard" width="100%" />
-<img src="flow.jpg" alt="Company Management System flow" width="100%" />
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="30%">
+      <img src="1.png" alt="Company Management System Login" width="100%" /><br />
+      <b>Secure Login &amp; Cloud Status</b>
+    </td>
+    <td align="center" width="70%">
+      <img src="2.png" alt="Company Management System Dashboard" width="100%" /><br />
+      <b>Executive Dashboard &amp; Live Sync</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <img src="flow.jpg" alt="Company Management System Workflow" width="100%" /><br />
+      <b>End-to-End System Architecture &amp; Workflow</b>
+    </td>
+  </tr>
+</table>
+</div>
 <a id="overview"></a>
 ## 🔭 Overview
 
