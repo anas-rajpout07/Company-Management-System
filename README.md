@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.png" alt="Company Management System Banner" width="100%" />
+<img src="banner.png" alt="Company Management System Banner" width="100%" />
 
 <br />
 
@@ -313,6 +313,6 @@ I'm always open to collaborations, freelance work, and full-time opportunities.
 
 <br />
 
-<img src="./assets/footer_banner.png" alt="Footer Banner" width="100%" />
+<img src="footer_banner.png" alt="Footer Banner" width="100%" />
 
 </div>
