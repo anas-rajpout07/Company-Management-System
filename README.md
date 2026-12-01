@@ -14,7 +14,7 @@
 [![QuestPDF](https://img.shields.io/badge/QuestPDF-1E293B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://www.questpdf.com/)
 [![Windows Desktop](https://img.shields.io/badge/Windows%20Desktop-0F766E?style=for-the-badge&logo=windows&logoColor=white)](#)
 
-[Overview](#overview) · [The Problem](#the-problem) · [Architecture](#system-architecture) · [Workflow](#application--sync-pipeline) · [Features](#key-features--modules) · [Screenshots](#screenshots) · [Database](#database-schema) · [Author](#author)
+[Overview](#overview) · [The Problem](#the-problem) · [Architecture](#system-architecture) · [Workflow](#application--sync-pipeline) · [Features](#key-features--modules) · [Screenshots](#screenshots) · [Database](#database-schema) · [Connect](#lets-work-together)
 
 </div>
 
@@ -34,7 +34,7 @@
 - [🗄️ Database Schema](#database-schema)
 - [🔐 Security & Valuation Audit](#security--valuation-audit)
 - [🚀 Future Improvements](#future-improvements)
-- [🤝 Author](#author)
+- [🤝 Let's Work Together](#lets-work-together)
 
 ---
 
@@ -289,13 +289,30 @@ When generating an A4 **Company Share Value & Exit Statement** (`ExitStatement_<
 
 ---
 
-<a id="author"></a>
-## 🤝 Author
+<a id="lets-work-together"></a>
+## 🤝 Let's Work Together
 
 <div align="center">
 
-**Anas Waqas**
+**Have an idea, a freelance project, or want to collaborate on software & AI engineering?**  
+I'm always open to collaborations, freelance work, and full-time opportunities.
 
-[![GitHub](https://img.shields.io/badge/GitHub-anas--rajpout07-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/anas-rajpout07)
+<br />
+
+[![Email](https://img.shields.io/badge/Email-anaswaqas5393%40gmail.com-10B981?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0F2318)](mailto:anaswaqas5393@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Anas%20Waqas-10B981?style=for-the-badge&labelColor=0F2318)](https://www.linkedin.com/in/anas-waqas-rajpout)
+[![GitHub](https://img.shields.io/badge/GitHub-anas--rajpout07-10B981?style=for-the-badge&logo=github&logoColor=white&labelColor=0F2318)](https://github.com/anas-rajpout07)
+
+<br /><br />
+
+⭐ **If you like this project, please give it a star. It really helps!** ⭐
+
+<br />
+
+### *"Offline speed when disconnected. Cloud authority when online. Audited math at every step."*
+
+<br />
+
+<img src="./assets/footer_banner.png" alt="Footer Banner" width="100%" />
 
 </div>
