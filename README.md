@@ -37,7 +37,9 @@
 - [🤝 Let's Work Together](#lets-work-together)
 
 ---
-
+<img src="1.png" alt="Company Management System login" width="100%" />
+<img src="2.png" alt="Company Management System dashboard" width="100%" />
+<img src="flow.jpg" alt="Company Management System flow" width="100%" />
 <a id="overview"></a>
 ## 🔭 Overview
 
